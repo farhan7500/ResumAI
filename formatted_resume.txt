@@ -1,0 +1,85 @@
+assistant
+
+Here is the unformatted plaintext string capturing all the details from the given resume:
+
+Farhan Nomani
+Email: farhan7500 @gmail.com
+Phone: +91 9833418231
+Address: Bangalore, India
+LinkedIn: linkedin.com/in/farhannomani
+GitHub: github.com/farhan7500
+
+Professional Summary:
+Principal Software Engineer with 15+ years of experience designing and building scalable, cloud-native systems. 
+Core contributor to Oracle Cloud Infrastructure (OCI) Fleet Application Management, specializing in distributed 
+systems, microservices architecture, and automation at scale. Proven track record of delivering resilient services, 
+improving system reliability, and enabling large-scale infrastructure operations.
+
+Technical Skills:
+Languages — Python Java
+Python Concurrency & Design — asyncio   Multithreading   Multiprocessing    OOPS   Design Patterns
+Frameworks — Django REST Framework 
+FastAPI 
+Spring Boot 
+Dropwizard
+Infrastructure/DevOps — Docker  Kubernetes  Ansible  
+Jenkins
+Databases — Oracle DB MySQL Redis
+Tools & Messaging — Kafka  Git  github.com  GitLab  jira
+Cloud — AWS  GCP  oracle cloud infrastructure (OCI)
+Core Competencies — Distributed Systems   Microservices Architecture    Event-Driven Architecture    Test Automation
+
+Work Experience:
+
+Principal Software Developer, Oracle
+Oracle Cloud Infrastructure (OCI) — Fleet Application Management
+
+• Architected the OCI Fleet Application Management service, enabling management of 100K+ resources and driving 3x operational efficiency through large-scale automation and compliance workflows.
+04/2019 – 04/2026
+Bangalore, India
+
+• Led end-to-end system design of distributed, cloud-native REST based microservices handling high-throughput workloads, achieving 99.9%+ service availability.
+• Designed an event-driven architecture using Kafka, enabling real-time, decoupled communication across services.
+• Built high-scale data pipelines and synchronization services ensuring real-time consistency between NoSQL and Oracle DB systems.
+• Developed a real-time notification platform delivering critical alerts to thousands of users, improving incident response.
+• Implemented metering and telemetry systems processing high-volume events for billing and operational insights.
+• Architectured a plugin-based execution framework supporting large-scale automated runbook executions daily.
+• Mentored engineers and led design/ code reviews, improving engineering quality and standards.
+
+Oracle Managed Cloud Services (MCS)
+
+• Developed a robust automation framework utilizing concurrent Python programming for MCS lifecycle activities on host clusters across various teams.
+• Structured RESTful APIs using Django Rest Framework to schedule automation jobs and query real-time execution results.
+• Created a cloning framework for Oracle DB and EBS applications with support for multi-node execution.
+
+• Established a health check framework for Oracle DB and applications, managing security, performance, and scalability.
+
+Senior Consultant, Capgemini
+
+• Developed 'Discovery' and 'Factory Reset' features for HPE Hyper Converged Operating Environment (HCOE) provisioning.
+• Created Ansible playbooks and modules for automated installation of HPE 3PAR Docker volume plugins on Kubernetes clusters.
+01/2016 – 04/2019
+Mumbai, India
+
+• Maintained object-oriented (OOPS) Python-based HPE 3PAR open-source client and Ansible modules for device management.
+
+Assistant Consultant, Tata Consultancy Services
+
+• Developed a data center simulator simulating control path interface behavior for 
+Storage, Networks, and Servers.
+• Built a Storage wrapper service to communicate with HPE 3PAR TCL interfaces for manageability applications.
+05/2008 – 01/2016
+Mumbai, India / Bristol, UK
+
+• Developed automated functional and unit tests for HPE 3PAR and StoreOnce deduplication applications.
+
+Education & Certifications:
+
+Bachelor of Engineering in Computer Science & Engineering, Dr. B.R. Ambedkar University, Agra
+Certifications:
+
+• OCI Architect Associate
+• oci foundations
+• google cloud associate cloud engineer (gcp)
+• comptia storage+
+• ISEB/ istqb foundation
